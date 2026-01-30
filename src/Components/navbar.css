@@ -1,0 +1,15 @@
+.navbar {
+  height: 65px;
+}
+
+.navbar img {
+  transition: transform 0.3s ease;
+}
+
+.navbar img:hover {
+  transform: scale(1.05);
+}
+
+.btn-outline-danger:hover {
+  transform: translateY(-1px);
+}

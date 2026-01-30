@@ -1,0 +1,22 @@
+.dashboard-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 15px;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Gradients */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.bg-gradient-success {
+  background: linear-gradient(135deg, #11998e, #38ef7d);
+}
+
+.bg-gradient-info {
+  background: linear-gradient(135deg, #2193b0, #6dd5ed);
+}

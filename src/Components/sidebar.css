@@ -1,0 +1,68 @@
+/* Sidebar container */
+.sidebar {
+  width: 260px;
+  height: 20vh;
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+}
+
+/* Header */
+.sidebar-header {
+  padding: 20px 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+}
+
+/* Menu */
+.sidebar-menu {
+  padding: 10px;
+}
+
+.menu-title {
+  font-size: 11px;
+  font-weight: bold;
+  color: #6b7280;
+  margin: 15px 10px 5px;
+}
+
+/* Links */
+.sidebar .nav-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  margin-bottom: 4px;
+  border-radius: 8px;
+  color: #374151;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* .sidebar .nav-link:hover {
+  background: #f3f4f6;
+  transform: translateX(5px);
+} */
+
+.sidebar .nav-link.active {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+/* Logout */
+/* .logout-box {
+  padding: px;
+  border-top: 1px solid #eee;
+} */
